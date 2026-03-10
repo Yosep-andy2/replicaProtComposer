@@ -1,0 +1,37 @@
+# Web Framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+
+# PyTorch CPU - install separately:
+# pip install torch==1.12.1 --index-url https://download.pytorch.org/whl/cpu
+# (listed here for documentation only)
+# torch==1.12.1
+
+# Scientific stack
+numpy==1.21.2
+scipy==1.7.1
+biopython==1.79
+scikit-learn==1.3.2
+
+# ProtComposer core deps
+einops==0.6.1
+ml-collections==0.1.0
+omegaconf==2.3.0
+dm-tree==0.1.6
+modelcif==0.7
+absl-py==1.4.0
+
+# Structure tools
+biotite==0.37.0
+pydssp==0.0.7
+
+# Utilities
+pandas==1.5.3
+matplotlib==3.7.2
+tqdm==4.66.1
+pydantic==2.7.1
+PyYAML==6.0.1
+
+# ESM (protein language model embeddings)
+fair-esm==2.0.0

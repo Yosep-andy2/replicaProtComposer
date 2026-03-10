@@ -1,0 +1,31 @@
+# Sampling defaults — optimized for CPU / 8GB RAM
+sampling:
+  guidance: 1.0
+  num_prots: 1          # Keep at 1 for 8GB RAM
+  nu: 5
+  sigma: 6
+  helix_frac: 0.4
+  seed: 42
+  num_blobs: 9
+  batch_size: 1          # CRITICAL: never increase above 1 on CPU
+
+# Model checkpoints
+checkpoints:
+  pdb: "model_weights/trained_on_pdb.ckpt"
+  afdb: "model_weights/trained_on_afdb.ckpt"
+  default: "pdb"
+
+# Paths
+paths:
+  results_dir: "results"
+  data_dir: "data"
+  test_set: "data/test_set"
+
+# Server
+server:
+  host: "0.0.0.0"
+  port: 8000
+  reload: true
+
+# Device
+device: "cpu"        # Force CPU — no GPU required

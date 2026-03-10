@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProtComposer — Compositional Protein Structure Generation</title>
+    <meta name="description" content="CPU-adapted replica of NVlabs ProtComposer: generate protein backbone structures conditioned on 3D ellipsoids. ICLR 2025 paper implementation." />
+    <!-- 3Dmol.js for protein structure visualization -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    <script src="https://3dmol.org/build/3Dmol-min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
